@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -x
 
 # Clone the certification tools repo to a local directory.
 # If the repo is already available locally, fetch the latest version.
